@@ -4,6 +4,7 @@ $disabled-input-height: 22px;
 :root,
 [data-theme="light"] {
 	--brand-color: var(--primary);
+	--primary: var(--blue-500);
 
 	--padding-xs: 5px;
 	--padding-sm: 7px;
@@ -31,7 +32,7 @@ $disabled-input-height: 22px;
 	// SVG Colors
 	--icon-fill: transparent;
 	--icon-fill-bg: var(--fg-color);
-	--icon-stroke: var(--gray-800);
+	--icon-stroke: var(--blue-800);
 
 	// Background Text Color Pairs
 	--bg-blue: var(--blue-100);
@@ -42,7 +43,7 @@ $disabled-input-height: 22px;
 	--bg-orange: var(--orange-100);
 	--bg-red: var(--red-100);
 	--bg-gray: var(--gray-100);
-	--bg-grey: var(--gray-100);
+	--bg-grey: var(--blue-100);
 	--bg-light-gray: var(--gray-100);
 	--bg-dark-gray: var(--gray-400);
 	--bg-darkgrey: var(--gray-400);
@@ -58,7 +59,7 @@ $disabled-input-height: 22px;
 	--text-on-orange: var(--orange-700);
 	--text-on-red: var(--red-700);
 	--text-on-gray: var(--gray-700);
-	--text-on-grey: var(--gray-700);
+	--text-on-grey: var(--blue-700);
 	--text-on-darkgrey: var(--gray-800);
 	--text-on-dark-gray: var(--gray-800);
 	--text-on-light-gray: var(--gray-800);
@@ -79,15 +80,15 @@ $disabled-input-height: 22px;
 	// Layout Colors
 	--bg-color: white;
 	--fg-color: white;
-	--subtle-accent: var(--gray-50);
-	--subtle-fg: var(--gray-100);
+	--subtle-accent: var(--blue-50);
+	--subtle-fg: var(--blue-100);
 	--navbar-bg: var(--neutral);
-	--fg-hover-color: var(--gray-100);
+	--fg-hover-color: var(--blue-100);
 	--card-bg: var(--fg-color);
 	--disabled-text-color: var(--gray-600);
 	--disabled-control-bg: var(--gray-50);
-	--control-bg: var(--gray-100);
-	--control-bg-on-gray: var(--gray-200);
+	--control-bg: var(--blue-100);
+	--control-bg-on-blue: var(--blue-200);
 	--awesomebar-focus-bg: var(--fg-color);
 	--modal-bg: white;
 	--toast-bg: var(--modal-bg);
@@ -96,29 +97,29 @@ $disabled-input-height: 22px;
 	--awesomplete-hover-bg: var(--control-bg);
 
 	// Button Colors
-	--btn-primary: var(--gray-900);
-	--btn-default-bg: var(--gray-100);
-	--btn-default-hover-bg: var(--gray-300);
+	--btn-primary: var(--blue-500);
+	--btn-default-bg: var(--blue-100);
+	--btn-default-hover-bg: var(--blue-300);
 
 	// Border Colors
-	--border-primary: var(--gray-900);
+	--border-primary: var(--blue-900);
 
 	// Other Colors
-	--sidebar-select-color: var(--gray-100);
+	--sidebar-select-color: var(--blue-100);
 
-	--scrollbar-thumb-color: var(--gray-400);
-	--scrollbar-track-color: var(--gray-200);
+	--scrollbar-thumb-color: var(--blue-400);
+	--scrollbar-track-color: var(--blue-200);
 
-	--shadow-inset: inset 0px -1px 0px var(--gray-300);
-	--border-color: var(--gray-200);
-	--dark-border-color: var(--gray-300);
-	--table-border-color: var(--gray-200);
-	--highlight-color: var(--gray-50);
+	--shadow-inset: inset 0px -1px 0px var(--blue-300);
+	--border-color: var(--blue-200);
+	--dark-border-color: var(--blue-300);
+	--table-border-color: var(--blue-200);
+	--highlight-color: var(--blue-50);
 	--yellow-highlight-color: var(--yellow-50);
 
-	--btn-group-border-color: var(--gray-300);
+	--btn-group-border-color: var(--blue-300);
 
-	--placeholder-color: var(--gray-50);
+	--placeholder-color: var(--blue-50);
 
 	--highlight-shadow: 1px 1px 10px var(--blue-50), 0px 0px 4px var(--blue-600);
 
@@ -126,7 +127,7 @@ $disabled-input-height: 22px;
 	--code-block-bg: var(--gray-900);
 	--code-block-text: var(--gray-400);
 
-	--primary-color: var(--gray-900);
+	--primary-color: var(--blue-500);
 	--btn-height: 28px;
 
 	// input
@@ -138,7 +139,7 @@ $disabled-input-height: 22px;
 	--checkbox-size: 14px;
 	--checkbox-color: var(--neutral-black);
 
-	--checkbox-focus-shadow: 0 0 0 2px var(--gray-300);
+	--checkbox-focus-shadow: 0 0 0 2px var(--blue-300);
 	--checkbox-gradient: linear-gradient(180deg, var(--primary) -124.51%, var(--primary) 100%);
 	--checkbox-disabled-gradient: linear-gradient(
 		180deg,
@@ -147,7 +148,7 @@ $disabled-input-height: 22px;
 	);
 
 	// switch
-	--switch-bg: var(--gray-300);
+	--switch-bg: var(--blue-300);
 
 	// "diff" colors
 	--diff-added: var(--green-100);
