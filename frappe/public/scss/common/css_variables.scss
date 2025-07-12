@@ -78,12 +78,12 @@ $disabled-input-height: 22px;
 	--alert-bg-success: var(--green-100);
 
 	// Layout Colors
-	--bg-color: white;
-	--fg-color: white;
-	--subtle-accent: var(--blue-50);
+	--bg-color: var(--blue-50);
+	--fg-color: var(--blue-100);;
+	--subtle-accent: var(--blue-100);
 	--subtle-fg: var(--blue-100);
 	--navbar-bg: var(--neutral);
-	--fg-hover-color: var(--blue-100);
+	--fg-hover-color: var(--blue-300);
 	--card-bg: var(--fg-color);
 	--disabled-text-color: var(--gray-600);
 	--disabled-control-bg: var(--gray-50);
@@ -105,7 +105,7 @@ $disabled-input-height: 22px;
 	--border-primary: var(--blue-900);
 
 	// Other Colors
-	--sidebar-select-color: var(--blue-100);
+	--sidebar-select-color: var(--blue-200);
 
 	--scrollbar-thumb-color: var(--blue-400);
 	--scrollbar-track-color: var(--blue-200);
