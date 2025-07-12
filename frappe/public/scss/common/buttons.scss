@@ -55,12 +55,12 @@
 .btn-primary-light {
 	@include button-variant(
 		// not happy with this
-		$background: $gray-300,
-		$border: $gray-800,
-		$hover-background: $gray-200,
-		$hover-border: $gray-300,
-		$active-background: $gray-300,
-		$active-border: $gray-200
+		$background: $blue-300,
+		$border: $blue-800,
+		$hover-background: $blue-200,
+		$hover-border: $blue-300,
+		$active-background: $blue-300,
+		$active-border: $blue-200
 	);
 
 	color: var(--primary);

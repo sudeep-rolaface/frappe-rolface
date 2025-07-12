@@ -94,7 +94,7 @@ body {
 	padding: 7px;
 	border-radius: var(--border-radius-lg);
 	height: 100%;
-	background-color: white;
+	background-color: #edf6fd;
 
 	.btn {
 		box-shadow: none;
@@ -181,7 +181,7 @@ body {
 		box-shadow: none;
 		background-color: var(--control-bg);
 		color: var(--text-muted);
-		border: 1px dashed var(--gray-400);
+		border: 1px dashed var(--blue-400);
 		cursor: pointer;
 	}
 
