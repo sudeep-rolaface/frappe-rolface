@@ -79,10 +79,10 @@ $disabled-input-height: 22px;
 
 	// Layout Colors
 	--bg-color: var(--blue-50);
-	--fg-color: var(--blue-50);;
+	--fg-color: var(--blue-100);;
 	--subtle-accent: var(--blue-100);
 	--subtle-fg: var(--blue-100);
-	--navbar-bg: var(--blue-100);
+	--navbar-bg: var(--fg-color);
 	--fg-hover-color: var(--blue-300);
 	--card-bg: var(--fg-color);
 	--disabled-text-color: var(--gray-600);

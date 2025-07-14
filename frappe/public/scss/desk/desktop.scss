@@ -94,7 +94,7 @@ body {
 	padding: 7px;
 	border-radius: var(--border-radius-lg);
 	height: 100%;
-	background-color: #edf6fd;
+	background-color: var(--fg-color);
 
 	.btn {
 		box-shadow: none;
@@ -955,7 +955,7 @@ body {
 	}
 
 	.layout-main-section {
-		background-color: var(--fg-color);
+		background-color: var(--bg-color);
 		box-shadow: none;
 		padding: var(--padding-sm) var(--padding-md);
 	}
