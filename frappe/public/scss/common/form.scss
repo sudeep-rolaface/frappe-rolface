@@ -1,5 +1,5 @@
 .form-control {
-	border: none;
+	border: 1px solid var(--blue-400);
 	height: var(--input-height);
 	@include get_textstyle("base", "regular");
 	border-radius: var(--border-radius-sm);
